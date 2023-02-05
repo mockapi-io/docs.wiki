@@ -1,5 +1,3 @@
-# Getting started
-
 This guide will help you get started with [mockapi.io](https://mockapi.io) by building APIs for a simple Todo app. It will also go over some of the key concepts.
 
 ## Create a project
