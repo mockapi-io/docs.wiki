@@ -1,14 +1,14 @@
-This guide will help you get started with [mockapi.io](https://mockapi.io) by building APIs for a simple Todo app. It will also go over some of the key concepts.
+This guide will help you get started with [mockapi.io](https://mockapi.io) by building APIs for a simple Todo app. It will also go over some of the key concepts:
 
-[Create a project](#create-a-project)
-[Create a resource](#create-a-resource)
-[Generating data](#generating-data)
-[Code examples](#code-examples)
-[Filtering](#filtering)
-[Pagination](#pagination)
-[Relations between resources](#relations-between-resources)
+- [Projects](#projects)
+- [Resources](#resources)
+- [Generating data](#generating-data)
+- [Code examples](#code-examples)
+- [Filtering](#filtering)
+- [Pagination](#pagination)
+- [Relations between resources](#relations-between-resources)
 
-## Create a project
+## Projects
 Let's add our first project and call it **Todo app**.
 <img width="1000" alt="project_form" src="https://user-images.githubusercontent.com/1930058/216849130-9d064208-3d7c-462d-9c52-ef4d0d8480b5.png">
 
@@ -16,7 +16,7 @@ Each project gets its own unique base URL that all endpoints under it will share
 
 ![url](https://user-images.githubusercontent.com/1930058/216849166-226824eb-64f3-46e4-9a99-055d0b67af67.png)
 
-## Create a resource
+## Resources
 Next, you'll need to add endpoints to your project. In mockapi.io, this is achieved by creating a Resource.
 
 <img width="1000" alt="resource_form" src="https://user-images.githubusercontent.com/1930058/216849172-dac1c53a-d552-4e61-8edc-26c4b5103dd5.png">
