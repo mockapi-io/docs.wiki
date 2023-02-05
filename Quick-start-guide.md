@@ -1,5 +1,13 @@
 This guide will help you get started with [mockapi.io](https://mockapi.io) by building APIs for a simple Todo app. It will also go over some of the key concepts.
 
+[Create a project](#create-a-project)
+[Create a resource](#create-a-resource)
+[Generating data](#generating-data)
+[Code examples](#code-examples)
+[Filtering](#filtering)
+[Pagination](#pagination)
+[Relations between resources](#relations-between-resources)
+
 ## Create a project
 Let's add our first project and call it **Todo app**.
 <img width="1000" alt="project_form" src="https://user-images.githubusercontent.com/1930058/216849130-9d064208-3d7c-462d-9c52-ef4d0d8480b5.png">
