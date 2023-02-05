@@ -3,7 +3,7 @@
 ## What is mockapi.io?
 mockapi.io is a simple tool that lets you easily mock up APIs, generate custom data, and perform operations on it using RESTful interface. It is meant to be used as a prototyping/testing/learning tool.
 
-1. [Getting started](/getting-started.md)
+1. [Quick start guied](https://github.com/mockapi-io/docs/wiki/Quick-start-guide)
 3. [Code examples](#code-examples)
 2. [Resource schema](#resource-schema)
 3. [Relations between resources](#relations-between-resources)
