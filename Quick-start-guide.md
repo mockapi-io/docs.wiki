@@ -182,5 +182,3 @@ fetch(url, {
 
 https://user-images.githubusercontent.com/1930058/216849995-958a6ba2-ac88-4764-9354-50e66d6aa01c.mp4
 
-<video controls width="250" src="https://user-images.githubusercontent.com/1930058/216849995-958a6ba2-ac88-4764-9354-50e66d6aa01c.mp4">
-</video>
