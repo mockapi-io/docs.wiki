@@ -44,12 +44,12 @@ Now, the only thing left is to let mockapi.io generate the data for you. On the 
 
 <img width="1000" alt="generate_data" src="https://user-images.githubusercontent.com/1930058/216849549-f3c893f6-e60d-434f-a675-a85de2c5ecb7.png">
 
-You should now have mock data to work with! To check what was generated, click on the Data button. This will bring up a modal window where you can inspect and manually update any record you want.
+You should now have mock data to work with! To check what was generated, click on the `Data` button next to the resource name. This will bring up a modal where you can inspect and manually update records.
 
 <img width="1000" alt="data_form" src="https://user-images.githubusercontent.com/1930058/216849309-303441e4-1f12-459b-9a64-3760b57f7edf.png">
 
 ## Code examples
-Now to the fun part - using our new APIs! The following examples are written in Javascript. A couple of things to note here are (1) mockapi.io expects `content-type:application/json` header, (2) data should be sent as a JSON inside the request body.
+The following examples are written in Javascript. A couple of things to note here are (1) mockapi.io expects `content-type:application/json` header, (2) data should be sent as a JSON inside the request body.
 
 **1. Get tasks**
 ```javascript
