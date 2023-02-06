@@ -184,3 +184,29 @@ fetch(url, {
 ```
 
 </details>
+
+## Sorting
+
+<details><summary>Sort tasks by title in ascending order</summary>
+
+```javascript
+const url = new URL('https://PROJECT_TOKEN.mockapi.io/users/1/tasks');
+url.searchParams.append('sortBy', 'title');
+url.searchParams.append('order', 'desc'); // order parameter is optional and will default to `asc`
+
+fetch(url, {
+  method: 'GET',
+  headers: {'content-type':'application/json'},
+}).then(res => {
+  if (res.ok) {
+      return res.json();
+  }
+  // handle error
+}).then(tasks => {
+  // list of tasks sorted by title in descending order
+}).catch(error => {
+  // handle error
+})
+```
+
+</details>
