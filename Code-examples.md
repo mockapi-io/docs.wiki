@@ -112,6 +112,19 @@ fetch('https://<PROJECT_TOKEN.mockapi.io/users/1/tasks/1', {
 </details>
 
 ## Filtering
+Filtering is implemented using search parameters
+
+/blogs?search=blog1 - search by all fields for string blog1
+/blogs?filter=blog1 - search by all fields for string blog1
+/blogs?title=blog1 - search by title field for string blog1
+
+|Parameter|Type|Example|Descripton
+|---|---|---|---|
+|`search`|`String`|`search=hello`|Get all items matching string `hello` in any of the fields|
+|`filter`|`String`|`filter=hello`|Get all items matching string `hello` in any of the fields|
+|`field_name`|`String`|`title=hello`|Get all items that have title field matching string `hello`|
+
+
 <details><summary>Get tasks that are not completed</summary>
 
 ```javascript
@@ -159,6 +172,15 @@ fetch(url, {
 </details>
 
 ## Pagination
+Pagination is implemented using search parameters
+
+|Parameter|Type|Example|Descripton
+|---|---|---|---|
+|`page`|`Number`|`page=1`|Get first page|
+|`p`|`Number`|`p=1`|Get first page|
+|`limit`|`Number`|`limit=10`|Get 10 items per page|
+|`l`|`Number`|`l=10`|Get 10 items per page|
+
 
 <details><summary>Get first 10 tasks that are not completed</summary>
 
@@ -186,6 +208,15 @@ fetch(url, {
 </details>
 
 ## Sorting
+Sorting is implemented using search parameters
+
+|Parameter|Type|Example|Descripton
+|---|---|---|---|
+|`sortBy`|`field_name`|`sortBy=title`|Sort items by title|
+|`sortby`|`field_name`|`sortby=title`|Sort items by title|
+|`orderBy`|`field_name`|`orderBy=title`|Sort items by title|
+|`orderby`|`field_name`|`orderby=title`|Sort items by title|
+|`order`|`asc\|desc`|`order=desc`|Sort items in the descending order|
 
 <details><summary>Sort tasks by title in ascending order</summary>
 
