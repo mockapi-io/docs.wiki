@@ -3,7 +3,7 @@
 Assuming your project looks like the screen shot above, [mockapi.io](https://mockapi.io) will generate the following endpoints:
 
 |Method|URL|Payload|Response|Description|
-|-|-|-|-|-|
+|---|---|---|---|---|
 |GET|`/users`||User[]|Get a list of users|
 |GET|`/users/{userId}`||User|Get a user by ID|
 |POST|`/users`|User|User|Create a new user|
@@ -19,7 +19,7 @@ Assuming your project looks like the screen shot above, [mockapi.io](https://moc
 
 >NOTE All examples are written in Javascript. A couple of things to note here are (1) mockapi.io expects `content-type:application/json` header, (2) data should be sent as a JSON inside the request body.
 
-<details>
+<details open>
 <summary>Get tasks</summary>
 
 ```javascript
@@ -114,10 +114,6 @@ fetch('https://<PROJECT_TOKEN.mockapi.io/users/1/tasks/1', {
 ## Filtering
 Filtering is implemented using search parameters
 
-/blogs?search=blog1 - search by all fields for string blog1
-/blogs?filter=blog1 - search by all fields for string blog1
-/blogs?title=blog1 - search by title field for string blog1
-
 |Parameter|Type|Example|Descripton
 |---|---|---|---|
 |`search`|`String`|`search=hello`|Get all items matching string `hello` in any of the fields|
@@ -125,7 +121,7 @@ Filtering is implemented using search parameters
 |`field_name`|`String`|`title=hello`|Get all items that have title field matching string `hello`|
 
 
-<details><summary>Get tasks that are not completed</summary>
+<details open><summary>Get tasks that are not completed</summary>
 
 ```javascript
 const url = new URL('https://PROJECT_TOKEN.mockapi.io/users/1/tasks');
@@ -182,7 +178,7 @@ Pagination is implemented using search parameters
 |`l`|`Number`|`l=10`|Get 10 items per page|
 
 
-<details><summary>Get first 10 tasks that are not completed</summary>
+<details open><summary>Get first 10 tasks that are not completed</summary>
 
 ```javascript
 const url = new URL('https://PROJECT_TOKEN.mockapi.io/users/1/tasks');
@@ -218,7 +214,7 @@ Sorting is implemented using search parameters
 |`orderby`|`field_name`|`orderby=title`|Sort items by title|
 |`order`|`asc\|desc`|`order=desc`|Sort items in the descending order|
 
-<details><summary>Sort tasks by title in ascending order</summary>
+<details open><summary>Sort tasks by title in ascending order</summary>
 
 ```javascript
 const url = new URL('https://PROJECT_TOKEN.mockapi.io/users/1/tasks');
