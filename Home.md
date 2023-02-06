@@ -4,3 +4,8 @@ mockapi.io is a simple tool that lets you easily mock up APIs, generate custom d
 
 1. [Quick start guide](https://github.com/mockapi-io/docs/wiki/Quick-start-guide)
 2. [Code examples](https://github.com/mockapi-io/docs/wiki/Code-examples)
+3. Projects `Coming soon`
+4. Resources `Coming soon`
+5. Filtering `Coming soon`
+6. Paging `Coming soon`
+7. Sorting `Coming soon`
