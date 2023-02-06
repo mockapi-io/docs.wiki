@@ -15,6 +15,8 @@ Assuming your project looks like the picture above, [mockapi.io](https://mockapi
 |PUT (or PATCH)|`/users/{userId}/tasks/{taskId}`|Task|Task|Update a task for a user|
 |Delete|`/users/{userId}/tasks/{taskId}`||Task|Delete a task|# Getting started
 
+## CRUD
+
 >NOTE All examples are written in Javascript. A couple of things to note here are (1) mockapi.io expects `content-type:application/json` header, (2) data should be sent as a JSON inside the request body.
 
 <details>
