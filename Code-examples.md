@@ -1,6 +1,6 @@
 <img width="1000" alt="Screen Shot 2023-02-05 at 4 34 07 PM" src="https://user-images.githubusercontent.com/1930058/216856189-3abb7a22-6582-4f60-a293-6cf0830e8894.png">
 
-Assuming your project looks like the picture above, [mockapi.io](https://mockapi.io) will generate the following endpoints:
+Assuming your project looks like the screen shot above, [mockapi.io](https://mockapi.io) will generate the following endpoints:
 
 |Method|URL|Payload|Response|Description|
 |-|-|-|-|-|
