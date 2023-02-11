@@ -120,34 +120,10 @@ Filtering is implemented using search parameters
 |`filter`|`String`|`filter=hello`|Get all items matching string `hello` in any of the fields|
 |`field_name`|`String`|`title=hello`|Get all items that have title field matching string `hello`|
 
-
-<details open><summary>Get tasks that are not completed</summary>
-
-```javascript
-const url = new URL('https://PROJECT_TOKEN.mockapi.io/users/1/tasks');
-url.searchParams.append('completed', false);
-
-fetch(url, {
-  method: 'GET',
-  headers: {'content-type':'application/json'},
-}).then(res => {
-  if (res.ok) {
-      return res.json();
-  }
-  // handle error
-}).then(tasks => {
-  // mockapi returns only incomplete tasks
-}).catch(error => {
-  // handle error
-})
-```
-
-</details>
-
 <details><summary>Get all tasks that match `hello` string</summary>
 
 ```javascript
-const url = new URL('https://PROJECT_TOKEN.mockapi.io/users/1/tasks');
+const url = new URL('https://PROJECT_TOKEN.mockapi.io/users/1/tasks?title=hello');
 url.searchParams.append('title', 'hello');
 
 fetch(url, {
@@ -160,6 +136,29 @@ fetch(url, {
   // handle error
 }).then(tasks => {
   // mockapi returns only tasks that match `hello` string
+}).catch(error => {
+  // handle error
+})
+```
+
+</details>
+
+<details open><summary>Get tasks that are not completed</summary>
+
+```javascript
+const url = new URL('https://PROJECT_TOKEN.mockapi.io/users/1/tasks?completed=true');
+url.searchParams.append('completed', false);
+
+fetch(url, {
+  method: 'GET',
+  headers: {'content-type':'application/json'},
+}).then(res => {
+  if (res.ok) {
+      return res.json();
+  }
+  // handle error
+}).then(tasks => {
+  // mockapi returns only incomplete tasks
 }).catch(error => {
   // handle error
 })
