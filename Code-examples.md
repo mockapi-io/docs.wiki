@@ -180,7 +180,7 @@ Pagination is implemented using search parameters
 <details open><summary>Get first 10 tasks that are not completed</summary>
 
 ```javascript
-const url = new URL('https://PROJECT_TOKEN.mockapi.io/users/1/tasks?complete');
+const url = new URL('https://PROJECT_TOKEN.mockapi.io/users/1/tasks');
 url.searchParams.append('completed', false);
 url.searchParams.append('page', 1);
 url.searchParams.append('limit', 10);
