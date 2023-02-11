@@ -123,7 +123,7 @@ Filtering is implemented using search parameters
 <details open><summary>Get all tasks that match `hello` string</summary>
 
 ```javascript
-const url = new URL('https://PROJECT_TOKEN.mockapi.io/users/1/tasks?title=hello');
+const url = new URL('https://PROJECT_TOKEN.mockapi.io/users/1/tasks');
 url.searchParams.append('title', 'hello');
 
 fetch(url, {
@@ -146,7 +146,7 @@ fetch(url, {
 <details><summary>Get tasks that are not completed</summary>
 
 ```javascript
-const url = new URL('https://PROJECT_TOKEN.mockapi.io/users/1/tasks?completed=true');
+const url = new URL('https://PROJECT_TOKEN.mockapi.io/users/1/tasks');
 url.searchParams.append('completed', false);
 
 fetch(url, {
@@ -180,7 +180,7 @@ Pagination is implemented using search parameters
 <details open><summary>Get first 10 tasks that are not completed</summary>
 
 ```javascript
-const url = new URL('https://PROJECT_TOKEN.mockapi.io/users/1/tasks');
+const url = new URL('https://PROJECT_TOKEN.mockapi.io/users/1/tasks?complete');
 url.searchParams.append('completed', false);
 url.searchParams.append('page', 1);
 url.searchParams.append('limit', 10);
