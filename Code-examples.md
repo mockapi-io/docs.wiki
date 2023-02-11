@@ -120,7 +120,7 @@ Filtering is implemented using search parameters
 |`filter`|`String`|`filter=hello`|Get all items matching string `hello` in any of the fields|
 |`field_name`|`String`|`title=hello`|Get all items that have title field matching string `hello`|
 
-<details><summary>Get all tasks that match `hello` string</summary>
+<details open><summary>Get all tasks that match `hello` string</summary>
 
 ```javascript
 const url = new URL('https://PROJECT_TOKEN.mockapi.io/users/1/tasks?title=hello');
@@ -143,7 +143,7 @@ fetch(url, {
 
 </details>
 
-<details open><summary>Get tasks that are not completed</summary>
+<details><summary>Get tasks that are not completed</summary>
 
 ```javascript
 const url = new URL('https://PROJECT_TOKEN.mockapi.io/users/1/tasks?completed=true');
