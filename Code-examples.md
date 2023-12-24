@@ -9,11 +9,11 @@ Assuming your project looks like the screen shot above, [mockapi.io](https://moc
 |POST|`/users`|User|User|Create a new user|
 |PUT (or PATCH)|`/users/{userId}`|User|User|Update a user|
 |Delete|`/users/{userId}`||User|Delete a user|
-|GET|`/users/{userId}/tasks`||Task[]|Get a list of tasks for a user|
-|GET|`/users/{userId}/tasks/{taskId}`||Task|Get a task by ID|
-|POST|`/users/{userId}/tasks`|Task|Task|Create a new task for a user|
-|PUT (or PATCH)|`/users/{userId}/tasks/{taskId}`|Task|Task|Update a task for a user|
-|Delete|`/users/{userId}/tasks/{taskId}`||Task|Delete a task|# Getting started
+|GET|`/users/{userId}/tasks` or `/tasks`||Task[]|Get a list of tasks for a user|
+|GET|`/users/{userId}/tasks/{taskId}` or `/tasks/{taskId}`||Task|Get a task by ID|
+|POST|`/users/{userId}/tasks` or `/tasks`|Task|Task|Create a new task for a user|
+|PUT (or PATCH)|`/users/{userId}/tasks/{taskId}` or `/tasks/{taskId}`|Task|Task|Update a task for a user|
+|Delete|`/users/{userId}/tasks/{taskId}` or `/tasks/{taskId}`||Task|Delete a task|# Getting started
 
 ## CRUD
 
